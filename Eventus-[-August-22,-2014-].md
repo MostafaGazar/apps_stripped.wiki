@@ -75,6 +75,14 @@ Some notes on how to improve Eventus for Android, experience and performance:
 13. GeneralSearchActivity.java
     * _searchable.xml_ and _searchable_ _meta-data_ will a more consisting search experience across the app http://developer.android.com/guide/topics/search/search-dialog.html
 
+14. AddFriendActivity.java, AddPollActivity.java, AddPostActivity.java, AgendaUsingTabStrip.java, AttendeesListActivity.java, CheckInActivity.java, CitiesActivity.java, EditProfileActivity.java, EventDetailsActivityNew.java, FeedsFollowUsers.java, GeneralSearchActivity.java, InterestsActivity.java, ...
+    * Avoid inline resources:
+        * `setTextColor(Color.parseColor("#aaaaaa"))`
+        * `getSupportActionBar().setTitle("Create poll")`
+        * `setHint("Answer # " + ...)`
+        * `getSupportActionBar().setTitle("Create post")`
 
+15. Maybe add more checks to http://eventtus.com/user/forgot-password/request because this page can expose usernames registered in the system
 
+16. I think http://viewpagerindicator.com/ is better and more widely used than https://github.com/pakerfeldt/android-viewflow. It appears that you are already using that is why I was not sure why would you use ViewFlow too.
 
