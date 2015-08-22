@@ -1,4 +1,4 @@
-Some notes on how to improve Tango experience and performance:
+Some notes on how to improve Tango for Android, experience and performance:
 ----
 1. FloatingChatHeads:
     * Use `Scroller` or [**`OverScroller`**](http://developer.android.com/reference/android/widget/OverScroller.html) to handle the ChatHead movement _onFling_ instead of _SlideAnimation_. 
