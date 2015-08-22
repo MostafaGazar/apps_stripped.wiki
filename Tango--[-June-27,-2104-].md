@@ -32,3 +32,5 @@ Some notes on how to improve Tango experience and performance:
     ![profile_settings_1](https://dl.dropboxusercontent.com/u/31123652/apps_stripped/Tango/profile_settings_1.png)
     ![profile_settings_2](https://dl.dropboxusercontent.com/u/31123652/apps_stripped/Tango/profile_settings_2.png)
     ![profile_settings_3](https://dl.dropboxusercontent.com/u/31123652/apps_stripped/Tango/profile_settings_3.png)
+
+7. Obfuscation should be the way to go, check [src_tree.pdf](https://dl.dropboxusercontent.com/u/31123652/apps_stripped/Tango/src_tree.pdf). Plus it would help decrease the app size by 1 MB or even slightly more, dex file should be smaller after obfuscation.
