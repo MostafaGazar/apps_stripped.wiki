@@ -25,7 +25,7 @@ Can be used to automatically login users to the Android app if they already have
         android:title="@string/menu_search_label" />
 * _SpannableStringBuilder.java_: `paramSpannableStringBuilder.append(paramString1).append(" ").append(paramString2);` can be replaced with `TextUtils.concat(paramSpannableStringBuilder, paramString1, " ", paramString2);` no difference in functionality, just improves code readability.
 * avoid_progress_dialogs.png: Because it forces user to stare at the screen with no interaction.
-
+    ![avoid_progress_dialogs](https://dl.dropboxusercontent.com/u/31123652/apps_stripped/Booking/avoid_progress_dialogs.png)
 * side-drawer.png: It is overwhelming and can have fewer items, items like "Lists" (require sign-in) and "Recent searches" (already visible in home screen) can be removed.
 
 * User interaction with side-drawers is not high so they are a bit tricky, http://thenextweb.com/dd/2014/04/08/ux-designers-side-drawer-navigation-costing-half-user-engagement/
