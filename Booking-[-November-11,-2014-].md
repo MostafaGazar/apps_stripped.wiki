@@ -27,15 +27,21 @@ Can be used to automatically login users to the Android app if they already have
 * avoid_progress_dialogs.png: Because it forces user to stare at the screen with no interaction.
     ![avoid_progress_dialogs](https://dl.dropboxusercontent.com/u/31123652/apps_stripped/Booking/avoid_progress_dialogs.png)
 * side-drawer.png: It is overwhelming and can have fewer items, items like "Lists" (require sign-in) and "Recent searches" (already visible in home screen) can be removed.
-
+    ![side-drawer](https://dl.dropboxusercontent.com/u/31123652/apps_stripped/Booking/side-drawer.png)
 * User interaction with side-drawers is not high so they are a bit tricky, http://thenextweb.com/dd/2014/04/08/ux-designers-side-drawer-navigation-costing-half-user-engagement/
-
 * wrong_overflow_menu_style.png: It is dark yet overall design feels like a Holo Light Theme.
-
+    ![wrong_overflow_menu_style](https://dl.dropboxusercontent.com/u/31123652/apps_stripped/Booking/wrong_overflow_menu_style.png)
 * inconsistent_icons_style.png: Inconsistent icons style, official Android icons could have been sufficient here.
-
+    ![inconsistent_icons_style](https://dl.dropboxusercontent.com/u/31123652/apps_stripped/Booking/inconsistent_icons_style.png)
 * Following http://source.android.com/source/code-style.html will improve code readability and maintainability. Some abstract classes for example currently in the codebase starts with Base and some do not, same for interfaces(starts with I), etc...
-
 * com.booking.common.data: It is an interesting package 
-
 * Adapt modern look and feel, Material Design, I did some simple skinning to some screens and in case there is a need to change something major A/B testing can be used to validate it.
+
+    ![inconsistent_search_pattern](https://dl.dropboxusercontent.com/u/31123652/apps_stripped/Booking/inconsistent_search_pattern.png)
+    ![spacing_issue_1](https://dl.dropboxusercontent.com/u/31123652/apps_stripped/Booking/spacing_issue_1.png)
+    ![spacing_issue_2](https://dl.dropboxusercontent.com/u/31123652/apps_stripped/Booking/spacing_issue_2.png)
+    ![spacing_issue_3](https://dl.dropboxusercontent.com/u/31123652/apps_stripped/Booking/spacing_issue_3.png)
+    ![spacing_issue_4](https://dl.dropboxusercontent.com/u/31123652/apps_stripped/Booking/spacing_issue_4.png)
+    ![incorrect_text_identation_1](https://dl.dropboxusercontent.com/u/31123652/apps_stripped/Booking/incorrect_text_identation_1.png)
+    ![incorrect_text_identation_2](https://dl.dropboxusercontent.com/u/31123652/apps_stripped/Booking/incorrect_text_identation_2.png)
+    ![unnecessary_tabs](https://dl.dropboxusercontent.com/u/31123652/apps_stripped/Booking/unnecessary_tabs.png)
